@@ -29,3 +29,21 @@ Each line is one revealed leaf:
 
 Files are written by `clearance.miner.run` and pushed by `clearance.miner.publish`. Anyone can
 recompute the validator's scores from these files, the gazette and the chain with `clearance.verify`.
+
+## Check a validator in one command
+
+`rehearsal-2919/` holds everything needed to recheck one scored issue: the validator's archive, the miners'
+reveals and a 1.5 MB gazette archive without names. It comes from a rehearsal on a private chain, with shifted
+deadlines and decisions that were already public, so it is not a live result. From a copy of
+[clearance-subnet](https://github.com/OoJae/clearance-subnet), with numpy, pandas and pyarrow installed:
+
+```
+python -m clearance.verify --url https://raw.githubusercontent.com/OoJae/clearance-reveals/main/rehearsal-2919
+```
+
+## Starter pack for miners
+
+The [latest release](https://github.com/OoJae/clearance-reveals/releases/latest) holds the data a new miner needs,
+about 112 MB. The [miner guide](https://github.com/OoJae/clearance-subnet/blob/main/docs/MINER.md) shows how to
+use it. The data comes from INPI's public gazette and open data. It has mark names, classes, dates and citations,
+and no applicants, agents or goods descriptions.

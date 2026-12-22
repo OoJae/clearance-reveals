@@ -1,0 +1,31 @@
+{
+ "from_week": 2918,
+ "last_issue": 2920,
+ "rows": 669775,
+ "content_sha256": "7ba395f74545a794b04f4f48a2aa6d95f649c8935d5ad96e4933d207fd65e7c1",
+ "archived_issues": [
+  2919
+ ],
+ "mirror_copies": {
+  "http://127.0.0.1:8766": "mirror"
+ },
+ "queues": {
+  "2918": {
+   "n": 653289,
+   "queue_hash": "a7598a2f900039f8f39662a8fea83a0b38121d9f42185aea5147bb63e75b7327"
+  },
+  "2919": {
+   "n": 649590,
+   "queue_hash": "c146a807942b9354e490283453b91dada9f20fef20bb27d7950952811bb0a60e"
+  },
+  "2920": {
+   "n": 648717,
+   "queue_hash": "727d243966d3ca475f6c0f4b1ae4b01a6dbbd0e314caca2e15f4405302069024"
+  }
+ },
+ "gazette_zip_sha256": {
+  "2918": "437869c2c5a3800466d9af8fd80423498ea0b15eb59a25a2464d12f6aedb948c",
+  "2919": "7873923aab019c1b4c168bc866db5814a1586814acfb8f63a8a175bf20a8fc96",
+  "2920": "8a38497a88cfa98eb8b6ec3243f8b5c98dcd7036e8a5f528cc3ce957d6adf573"
+ }
+}
